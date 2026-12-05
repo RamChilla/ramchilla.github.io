@@ -18,11 +18,11 @@
         "modernTitleId": "2035456122",
         "isBundle": false,
         "achievement": {
-          "currentAchievements": 5,
+          "currentAchievements": 14,
           "totalAchievements": 0,
-          "currentGamerscore": 60,
+          "currentGamerscore": 205,
           "totalGamerscore": 1000,
-          "progressPercentage": 6,
+          "progressPercentage": 20,
           "sourceVersion": 2,
           "baseGameCount": 1,
           "baseGameCompleted": 0,
@@ -36,7 +36,7 @@
         },
         "images": null,
         "titleHistory": {
-          "lastTimePlayed": "2026-11-26T08:56:00.9777409Z",
+          "lastTimePlayed": "2026-12-04T19:36:50.5215528Z",
           "visible": true,
           "canHide": true
         },
@@ -84,7 +84,7 @@
         },
         "images": null,
         "titleHistory": {
-          "lastTimePlayed": "2026-11-26T00:12:58.1309103Z",
+          "lastTimePlayed": "2026-12-04T19:34:53.3402064Z",
           "visible": true,
           "canHide": true
         },
@@ -1875,15 +1875,15 @@
           "PC",
           "XboxSeries"
         ],
-        "displayImage": "https://store-images.s-microsoft.com/image/apps.58815.13974579424110118.f25d72f8-8c3b-4aa5-9d1f-ec335023c9b3.a33bb192-d9d2-48fd-b7ab-9892f5ce53a9",
+        "displayImage": "https://store-images.s-microsoft.com/image/apps.55497.13974579424110118.9658d679-e688-455a-8db9-b3d7b8df8238.4a0d7a4a-9330-49c1-af2b-943caa3ee033",
         "mediaItemType": "Application",
         "modernTitleId": "1696147865",
         "isBundle": false,
         "achievement": {
           "currentAchievements": 0,
-          "totalAchievements": 132,
+          "totalAchievements": 140,
           "currentGamerscore": 0,
-          "totalGamerscore": 1810,
+          "totalGamerscore": 1900,
           "progressPercentage": 0,
           "sourceVersion": 2,
           "baseGameCount": 0,
@@ -8038,7 +8038,7 @@
           "sourceVersion": 3
         },
         "gamePass": {
-          "isGamePass": true
+          "isGamePass": false
         },
         "images": null,
         "titleHistory": {
@@ -11128,7 +11128,7 @@
         "titleId": "1128466428",
         "pfn": null,
         "bingId": "66acd000-77fe-1000-9115-d802434307fc",
-        "serviceConfigId": "1c5e0100-bdd8-4630-8e44-1ce33b3c29c1",
+        "serviceConfigId": "f83b0100-e263-4e90-899a-ad7b22032e1e",
         "windowsPhoneProductId": null,
         "name": "SUPER STREETFIGHTER IV ARCADE EDITION",
         "type": "Game",
@@ -12426,7 +12426,6 @@
         "titleId": "1480657407",
         "pfn": null,
         "bingId": "66acd000-77fe-1000-9115-d802584109ff",
-        "serviceConfigId": "792f0100-94d9-44fd-be83-47e321699fb3",
         "windowsPhoneProductId": null,
         "name": "Plants vs. Zombies",
         "type": "Game",
@@ -17351,7 +17350,7 @@
     ],
     "achievementSummary": {
       "mythicsUnlocked": 3,
-      "totalAchievementsUnlocked": 3082
+      "totalAchievementsUnlocked": 3091
     }
   },
   "code": 200
