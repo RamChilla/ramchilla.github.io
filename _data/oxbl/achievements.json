@@ -17,11 +17,11 @@
         "modernTitleId": "2035456122",
         "isBundle": false,
         "achievement": {
-          "currentAchievements": 15,
+          "currentAchievements": 17,
           "totalAchievements": 0,
-          "currentGamerscore": 220,
+          "currentGamerscore": 240,
           "totalGamerscore": 1000,
-          "progressPercentage": 22,
+          "progressPercentage": 24,
           "sourceVersion": 2,
           "baseGameCount": 1,
           "baseGameCompleted": 0,
@@ -33,7 +33,7 @@
         "gamePass": null,
         "images": null,
         "titleHistory": {
-          "lastTimePlayed": "2026-12-08T05:19:49.6540301Z",
+          "lastTimePlayed": "2026-12-14T21:24:00.8688871Z",
           "visible": true,
           "canHide": true
         },
@@ -78,7 +78,7 @@
         "gamePass": null,
         "images": null,
         "titleHistory": {
-          "lastTimePlayed": "2026-12-04T19:34:53.3402064Z",
+          "lastTimePlayed": "2026-12-10T22:58:24.2252998Z",
           "visible": true,
           "canHide": true
         },
@@ -271,7 +271,7 @@
           "XboxOne",
           "XboxSeries"
         ],
-        "displayImage": "http://store-images.s-microsoft.com/image/apps.42368.65187692735347017.3990a461-2db8-41ef-8bf8-33d50ff2e82a.c3b82bee-c39d-4e94-b239-2ab0170c2551",
+        "displayImage": "http://store-images.s-microsoft.com/image/apps.48259.65187692735347017.cfcf06d0-506a-450c-833b-93f1ec288265.2f9b38b8-cbe1-40a9-ae56-14c332a278c2",
         "mediaItemType": "Application",
         "modernTitleId": "558797228",
         "isBundle": false,
@@ -757,8 +757,8 @@
           "currentAchievements": 30,
           "totalAchievements": 0,
           "currentGamerscore": 1495,
-          "totalGamerscore": 2820,
-          "progressPercentage": 53,
+          "totalGamerscore": 2970,
+          "progressPercentage": 50,
           "sourceVersion": 2,
           "baseGameCount": 1,
           "baseGameCompleted": 1,
@@ -972,8 +972,8 @@
           "currentAchievements": 20,
           "totalAchievements": 0,
           "currentGamerscore": 210,
-          "totalGamerscore": 1000,
-          "progressPercentage": 21,
+          "totalGamerscore": 1500,
+          "progressPercentage": 14,
           "sourceVersion": 2,
           "baseGameCount": 1,
           "baseGameCompleted": 0,
@@ -2106,7 +2106,7 @@
           "PC",
           "XboxSeries"
         ],
-        "displayImage": "http://store-images.s-microsoft.com/image/apps.43711.13628462776883363.b5671ab7-c80f-40e6-93ba-83e5efc0e1a5.ec42daf2-e2ea-4298-922b-b4d9c26e7b10",
+        "displayImage": "http://store-images.s-microsoft.com/image/apps.34410.13628462776883363.92972fdd-d8d6-426e-94a0-00cd18eb498d.23704789-94cb-43b9-9e38-56c400a181cd",
         "mediaItemType": "Application",
         "modernTitleId": "1744726864",
         "isBundle": false,
@@ -2157,9 +2157,9 @@
         "isBundle": false,
         "achievement": {
           "currentAchievements": 0,
-          "totalAchievements": 52,
+          "totalAchievements": 56,
           "currentGamerscore": 0,
-          "totalGamerscore": 1000,
+          "totalGamerscore": 1045,
           "progressPercentage": 0,
           "sourceVersion": 2,
           "baseGameCount": 0,
@@ -8690,8 +8690,8 @@
           "currentAchievements": 5,
           "totalAchievements": 0,
           "currentGamerscore": 90,
-          "totalGamerscore": 4360,
-          "progressPercentage": 2,
+          "totalGamerscore": 4520,
+          "progressPercentage": 1,
           "sourceVersion": 2,
           "baseGameCount": 1,
           "baseGameCompleted": 0,
@@ -9024,7 +9024,7 @@
         "titleId": "1778794320",
         "pfn": "2483TMSALSOFT.DUET_39hezpxmxzaey",
         "bingId": null,
-        "windowsPhoneProductId": "7e5fc963-4716-429d-b0ff-cdddd2967cc7",
+        "windowsPhoneProductId": null,
         "name": "DUET",
         "type": "Game",
         "devices": [
@@ -9067,7 +9067,7 @@
         "titleId": "1903007727",
         "pfn": "Kiloo.SubwaySurfers_qfx47yxzeb82a",
         "bingId": null,
-        "windowsPhoneProductId": "bedff828-2697-4cc5-8661-1206d15e3e0c",
+        "windowsPhoneProductId": null,
         "name": "Subway Surfers",
         "type": "Game",
         "devices": [
@@ -16299,7 +16299,7 @@
     ],
     "achievementSummary": {
       "mythicsUnlocked": 3,
-      "totalAchievementsUnlocked": 3092
+      "totalAchievementsUnlocked": 3094
     }
   },
   "code": 200
