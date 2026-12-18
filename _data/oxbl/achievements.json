@@ -17,11 +17,11 @@
         "modernTitleId": "2035456122",
         "isBundle": false,
         "achievement": {
-          "currentAchievements": 17,
+          "currentAchievements": 20,
           "totalAchievements": 0,
-          "currentGamerscore": 240,
+          "currentGamerscore": 295,
           "totalGamerscore": 1000,
-          "progressPercentage": 24,
+          "progressPercentage": 29,
           "sourceVersion": 2,
           "baseGameCount": 1,
           "baseGameCompleted": 0,
@@ -33,7 +33,7 @@
         "gamePass": null,
         "images": null,
         "titleHistory": {
-          "lastTimePlayed": "2026-12-14T21:24:00.8688871Z",
+          "lastTimePlayed": "2026-12-18T02:49:11.1844675Z",
           "visible": true,
           "canHide": true
         },
@@ -57,7 +57,7 @@
           "XboxOne",
           "XboxSeries"
         ],
-        "displayImage": "http://store-images.s-microsoft.com/image/apps.32324.70702278257994163.557d3957-ee83-46b3-8b3d-29aed65fd4dc.11a1fa31-2b09-42b0-9a41-c1b8119a3bc5",
+        "displayImage": "http://store-images.s-microsoft.com/image/apps.4012.70702278257994163.d090ab68-ae28-4297-8757-a73a0626a1c2.cdab4a63-2394-4960-928b-857a4133a654",
         "mediaItemType": "Application",
         "modernTitleId": "267695549",
         "isBundle": false,
@@ -78,7 +78,7 @@
         "gamePass": null,
         "images": null,
         "titleHistory": {
-          "lastTimePlayed": "2026-12-10T22:58:24.2252998Z",
+          "lastTimePlayed": "2026-12-18T02:45:35.336384Z",
           "visible": true,
           "canHide": true
         },
@@ -495,7 +495,7 @@
           "totalGamerscore": 1000,
           "progressPercentage": 0,
           "sourceVersion": 2,
-          "baseGameCount": 0,
+          "baseGameCount": 1,
           "baseGameCompleted": 0,
           "isMythic": false
         },
@@ -627,7 +627,7 @@
           "totalGamerscore": 1000,
           "progressPercentage": 0,
           "sourceVersion": 2,
-          "baseGameCount": 0,
+          "baseGameCount": 1,
           "baseGameCompleted": 0,
           "isMythic": false
         },
@@ -671,7 +671,7 @@
           "totalGamerscore": 1000,
           "progressPercentage": 0,
           "sourceVersion": 2,
-          "baseGameCount": 0,
+          "baseGameCount": 1,
           "baseGameCompleted": 0,
           "isMythic": false
         },
@@ -749,7 +749,7 @@
           "XboxOne",
           "XboxSeries"
         ],
-        "displayImage": "http://store-images.s-microsoft.com/image/apps.45491.13654268679289325.ececb946-5639-4e77-b347-9d188d4e7e02.d4615c02-237f-4ec6-8ec6-a84aaeed586f",
+        "displayImage": "http://store-images.s-microsoft.com/image/apps.30111.13654268679289325.11de7be6-9f28-483c-94f9-43dfd64175dc.5fdce5d0-1a1e-4091-afbf-3756842ccb72",
         "mediaItemType": "Application",
         "modernTitleId": "1797327516",
         "isBundle": false,
@@ -931,7 +931,7 @@
           "totalGamerscore": 1000,
           "progressPercentage": 0,
           "sourceVersion": 2,
-          "baseGameCount": 0,
+          "baseGameCount": 1,
           "baseGameCompleted": 0,
           "isMythic": false
         },
@@ -1016,8 +1016,8 @@
           "currentAchievements": 4,
           "totalAchievements": 0,
           "currentGamerscore": 40,
-          "totalGamerscore": 1000,
-          "progressPercentage": 4,
+          "totalGamerscore": 1850,
+          "progressPercentage": 2,
           "sourceVersion": 2,
           "baseGameCount": 1,
           "baseGameCompleted": 0,
@@ -1235,7 +1235,7 @@
           "totalGamerscore": 1000,
           "progressPercentage": 0,
           "sourceVersion": 2,
-          "baseGameCount": 0,
+          "baseGameCount": 1,
           "baseGameCompleted": 0,
           "isMythic": false
         },
@@ -1767,7 +1767,7 @@
           "totalGamerscore": 1900,
           "progressPercentage": 0,
           "sourceVersion": 2,
-          "baseGameCount": 0,
+          "baseGameCount": 1,
           "baseGameCompleted": 0,
           "isMythic": false
         },
@@ -2162,7 +2162,7 @@
           "totalGamerscore": 1045,
           "progressPercentage": 0,
           "sourceVersion": 2,
-          "baseGameCount": 0,
+          "baseGameCount": 1,
           "baseGameCompleted": 0,
           "isMythic": false
         },
@@ -2603,7 +2603,7 @@
           "totalGamerscore": 1725,
           "progressPercentage": 0,
           "sourceVersion": 2,
-          "baseGameCount": 0,
+          "baseGameCount": 1,
           "baseGameCompleted": 0,
           "isMythic": false
         },
@@ -3247,7 +3247,7 @@
           "totalGamerscore": 1000,
           "progressPercentage": 0,
           "sourceVersion": 2,
-          "baseGameCount": 0,
+          "baseGameCount": 1,
           "baseGameCompleted": 0,
           "isMythic": false
         },
@@ -3292,7 +3292,7 @@
           "totalGamerscore": 2495,
           "progressPercentage": 0,
           "sourceVersion": 2,
-          "baseGameCount": 0,
+          "baseGameCount": 1,
           "baseGameCompleted": 0,
           "isMythic": false
         },
@@ -3515,7 +3515,7 @@
           "totalGamerscore": 2895,
           "progressPercentage": 0,
           "sourceVersion": 2,
-          "baseGameCount": 0,
+          "baseGameCount": 1,
           "baseGameCompleted": 0,
           "isMythic": false
         },
@@ -4041,7 +4041,7 @@
           "totalGamerscore": 1390,
           "progressPercentage": 0,
           "sourceVersion": 2,
-          "baseGameCount": 0,
+          "baseGameCount": 1,
           "baseGameCompleted": 0,
           "isMythic": false
         },
@@ -4159,7 +4159,7 @@
           "XboxOne",
           "XboxSeries"
         ],
-        "displayImage": "http://store-images.s-microsoft.com/image/apps.28781.63381296256995371.63fd92c7-ca2f-4730-a89d-ce2b9c6e5a2b.aa326692-8613-4caa-a624-b1e99e495e63",
+        "displayImage": "http://store-images.s-microsoft.com/image/apps.24767.63381296256995371.be17fee6-2c85-4df9-885e-06e3d70f9a1b.cdbd9c7a-a3a6-429d-9532-aef709f899ef",
         "mediaItemType": "Application",
         "modernTitleId": "171869406",
         "isBundle": false,
@@ -4170,7 +4170,7 @@
           "totalGamerscore": 1000,
           "progressPercentage": 0,
           "sourceVersion": 2,
-          "baseGameCount": 0,
+          "baseGameCount": 1,
           "baseGameCompleted": 0,
           "isMythic": false
         },
@@ -4256,7 +4256,7 @@
           "totalGamerscore": 1945,
           "progressPercentage": 0,
           "sourceVersion": 2,
-          "baseGameCount": 0,
+          "baseGameCount": 1,
           "baseGameCompleted": 0,
           "isMythic": false
         },
@@ -4346,7 +4346,7 @@
           "totalGamerscore": 1000,
           "progressPercentage": 0,
           "sourceVersion": 2,
-          "baseGameCount": 0,
+          "baseGameCount": 1,
           "baseGameCompleted": 0,
           "isMythic": false
         },
@@ -4692,7 +4692,7 @@
           "totalGamerscore": 2000,
           "progressPercentage": 0,
           "sourceVersion": 2,
-          "baseGameCount": 0,
+          "baseGameCount": 1,
           "baseGameCompleted": 0,
           "isMythic": false
         },
@@ -6303,7 +6303,7 @@
           "totalGamerscore": 1000,
           "progressPercentage": 0,
           "sourceVersion": 2,
-          "baseGameCount": 0,
+          "baseGameCount": 1,
           "baseGameCompleted": 0,
           "isMythic": false
         },
@@ -6651,7 +6651,7 @@
           "totalGamerscore": 1000,
           "progressPercentage": 0,
           "sourceVersion": 2,
-          "baseGameCount": 0,
+          "baseGameCount": 1,
           "baseGameCompleted": 0,
           "isMythic": false
         },
@@ -6736,7 +6736,7 @@
           "totalGamerscore": 1000,
           "progressPercentage": 0,
           "sourceVersion": 2,
-          "baseGameCount": 0,
+          "baseGameCount": 1,
           "baseGameCompleted": 0,
           "isMythic": false
         },
@@ -7043,7 +7043,7 @@
           "totalGamerscore": 1000,
           "progressPercentage": 0,
           "sourceVersion": 2,
-          "baseGameCount": 0,
+          "baseGameCount": 1,
           "baseGameCompleted": 0,
           "isMythic": false
         },
@@ -7218,7 +7218,7 @@
           "totalGamerscore": 1750,
           "progressPercentage": 0,
           "sourceVersion": 2,
-          "baseGameCount": 0,
+          "baseGameCount": 1,
           "baseGameCompleted": 0,
           "isMythic": false
         },
@@ -7304,7 +7304,7 @@
           "totalGamerscore": 2000,
           "progressPercentage": 0,
           "sourceVersion": 2,
-          "baseGameCount": 0,
+          "baseGameCount": 1,
           "baseGameCompleted": 0,
           "isMythic": false
         },
@@ -7392,7 +7392,7 @@
           "totalGamerscore": 1690,
           "progressPercentage": 0,
           "sourceVersion": 2,
-          "baseGameCount": 0,
+          "baseGameCount": 1,
           "baseGameCompleted": 0,
           "isMythic": false
         },
@@ -8132,7 +8132,7 @@
           "totalGamerscore": 1450,
           "progressPercentage": 0,
           "sourceVersion": 2,
-          "baseGameCount": 0,
+          "baseGameCount": 1,
           "baseGameCompleted": 0,
           "isMythic": false
         },
@@ -8682,7 +8682,7 @@
           "XboxOne",
           "XboxSeries"
         ],
-        "displayImage": "http://store-images.s-microsoft.com/image/apps.46523.69811231537758929.fc90ef4a-ab04-4596-8db8-fa6120f06b6b.880ed630-208c-467c-8dba-fbd8efc622c5",
+        "displayImage": "http://store-images.s-microsoft.com/image/apps.12755.69811231537758929.8bcd473b-e74d-4560-b091-8192d8c83976.f5c56eb6-16c2-4869-8632-bb2591bd176a",
         "mediaItemType": "Application",
         "modernTitleId": "312881568",
         "isBundle": false,
@@ -8866,7 +8866,7 @@
           "totalGamerscore": 1000,
           "progressPercentage": 0,
           "sourceVersion": 2,
-          "baseGameCount": 0,
+          "baseGameCount": 1,
           "baseGameCompleted": 0,
           "isMythic": false
         },
@@ -9171,7 +9171,7 @@
           "totalGamerscore": 1000,
           "progressPercentage": 0,
           "sourceVersion": 2,
-          "baseGameCount": 0,
+          "baseGameCount": 1,
           "baseGameCompleted": 0,
           "isMythic": false
         },
@@ -9258,7 +9258,7 @@
           "totalGamerscore": 5000,
           "progressPercentage": 0,
           "sourceVersion": 2,
-          "baseGameCount": 0,
+          "baseGameCount": 1,
           "baseGameCompleted": 0,
           "isMythic": false
         },
@@ -9522,7 +9522,7 @@
           "totalGamerscore": 1000,
           "progressPercentage": 0,
           "sourceVersion": 2,
-          "baseGameCount": 0,
+          "baseGameCount": 1,
           "baseGameCompleted": 0,
           "isMythic": false
         },
@@ -9786,7 +9786,7 @@
           "totalGamerscore": 1500,
           "progressPercentage": 0,
           "sourceVersion": 2,
-          "baseGameCount": 0,
+          "baseGameCount": 1,
           "baseGameCompleted": 0,
           "isMythic": false
         },
@@ -9918,7 +9918,7 @@
           "totalGamerscore": 1000,
           "progressPercentage": 0,
           "sourceVersion": 2,
-          "baseGameCount": 0,
+          "baseGameCount": 1,
           "baseGameCompleted": 0,
           "isMythic": false
         },
@@ -10224,7 +10224,7 @@
           "totalGamerscore": 1750,
           "progressPercentage": 0,
           "sourceVersion": 2,
-          "baseGameCount": 0,
+          "baseGameCount": 1,
           "baseGameCompleted": 0,
           "isMythic": false
         },
@@ -10793,7 +10793,7 @@
           "totalGamerscore": 1000,
           "progressPercentage": 0,
           "sourceVersion": 2,
-          "baseGameCount": 0,
+          "baseGameCount": 1,
           "baseGameCompleted": 0,
           "isMythic": false
         },
@@ -16299,7 +16299,7 @@
     ],
     "achievementSummary": {
       "mythicsUnlocked": 3,
-      "totalAchievementsUnlocked": 3094
+      "totalAchievementsUnlocked": 3097
     }
   },
   "code": 200
